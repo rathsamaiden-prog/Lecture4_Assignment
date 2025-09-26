@@ -1,0 +1,22 @@
+let people = ["Greg", "Mary", "Devon", "James"];
+
+people.forEach(people => console.log(people));
+people.shift();
+console.log(people);
+people.pop();
+console.log(people);
+people.unshift(`Matt`);
+console.log(people);
+people.push(`Aiden`);
+console.log(people);
+let newPeople = people.slice(2);
+console.log(newPeople);
+let maryIndex = people.indexOf(`Mary`);
+console.log(maryIndex);
+let fooIndex = people.indexOf(`Foo`);
+console.log(fooIndex);
+people = ["Greg", "Mary", "Devon", "James"];
+people.splice(2, 1, `Elizabeth`, `Artie`);
+console.log(people);
+let withBob = people.concat(`Bob`);
+console.log(withBob);
